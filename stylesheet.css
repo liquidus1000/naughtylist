@@ -1,0 +1,16 @@
+body {
+    background-color: red;
+}
+h1 {
+    font-size: 100px;
+    text-align: center;
+    font-family: "Berkshire Swash", serif;
+    margin-left: 20%;
+    margin-right: 20%;
+}
+ol {
+    font-size: 35px;
+    margin-left: 40%;
+    list-style-position: inside;
+    font-family: "Berkshire Swash", serif;
+}
